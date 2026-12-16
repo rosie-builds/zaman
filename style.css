@@ -5,7 +5,7 @@
   --shadow: 0 12px 30px rgba(21, 23, 28, .10); --shadow-sm: 0 4px 14px rgba(21, 23, 28, .06);
 }
 html, body { background: #e9e6df; }
-body { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; color: var(--ink); }
+body { font-family: 'El Messiri', system-ui, sans-serif; color: var(--ink); }
 #app { width: 390px; height: 844px; margin: 0 auto; background: var(--bg); position: relative; overflow: hidden; }
 .status { height: 46px; display: flex; align-items: center; justify-content: space-between; padding: 0 24px; font-size: 13px; font-weight: 600; }
 .status .icons { display: flex; gap: 5px; align-items: center; }
