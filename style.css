@@ -19,13 +19,13 @@ body { font-family: 'El Messiri', system-ui, sans-serif; color: var(--ink); }
 .icon-btn svg { width: 18px; height: 18px; color: var(--ink-2); }
 .badge { position: absolute; top: -5px; left: -5px; min-width: 17px; height: 17px; border-radius: 9px; background: var(--gold); color: #fff; font-size: 10px; font-weight: 700; display: grid; place-items: center; padding: 0 4px; }
 
-.hero { margin: 4px 20px 0; height: 132px; border-radius: 24px; overflow: hidden; position: relative; background: var(--dark); box-shadow: var(--shadow); }
-.hero img { width: 100%; height: 100%; object-fit: cover; opacity: .82; }
+.hero { margin: 4px 20px 0; border-radius: 24px; overflow: hidden; position: relative; background: var(--dark); box-shadow: var(--shadow); }
+.hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .82; }
 .hero .grad { position: absolute; inset: 0; background: linear-gradient(to left, rgba(12,13,17,.94) 8%, rgba(12,13,17,.55) 48%, rgba(12,13,17,.12) 100%); }
-.hero .body { position: absolute; inset: 0; padding: 18px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+.hero .body { position: relative; padding: 14px 18px 14px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
 .hero .eyebrow { font-size: 10px; color: #e6c893; font-weight: 600; background: rgba(230,200,147,.14); border: 1px solid rgba(230,200,147,.35); padding: 4px 9px; border-radius: 20px; }
-.hero h1 { font-size: 23px; line-height: 1.28; color: #fff; margin: 9px 0 12px; font-weight: 700; }
-.hero .cta { display: inline-flex; align-items: center; gap: 6px; background: #e6c893; color: #14161b; font-size: 12px; font-weight: 700; padding: 9px 14px; border-radius: 12px; }
+.hero h1 { font-size: 20px; line-height: 1.26; color: #fff; margin: 7px 0 9px; font-weight: 700; }
+.hero .cta { display: inline-flex; align-items: center; gap: 6px; background: #e6c893; color: #14161b; font-size: 11.5px; font-weight: 700; padding: 7px 13px; border-radius: 12px; }
 .hero .cta svg { width: 13px; height: 13px; }
 
 .cats { display: flex; gap: 9px; padding: 10px 20px 0; }
