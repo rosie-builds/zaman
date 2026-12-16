@@ -46,7 +46,6 @@ HTML + CSS ثابت (من غير build) — ده سورس التصميم الم�
 - `data.js` — بيانات المتجر (الأقسام، المنتجات، الأسعار).
 - `images.js` — خريطة صور المنتجات.
 - `app.js` — بناء الشاشات وربطها.
-- `banner.html` — بانر الـREADME (1200×630).
 - لوحة التحكم (ديسكتوب 1440×900): `admin-dash.html` (نظرة عامة)، `admin-orders.html` (الأوردرات)، `admin-seasons.html` (المواسم والخصومات)، `admin-newproduct.html` (إضافة منتج)، `admin-trash.html` (سلة المحذوفات).
 - `admin-mobile.html` — شاشة الأوردرات على الموبايل.
 - `imgs/` — صور المنتجات.
